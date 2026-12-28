@@ -1,5 +1,11 @@
 # ghostty-config
 
+![Ghostty](https://img.shields.io/badge/Ghostty-1.4.0-938aa9?style=flat-square) ![macOS](https://img.shields.io/badge/macOS-7fb4ca?style=flat-square&logo=apple&logoColor=white) ![Theme](https://img.shields.io/badge/theme-Kanso_Zen-87a987?style=flat-square)
+
+![Illustration of the setup: tabs, splits, glow background and cursor trail](assets/hero.svg)
+
+<sub>Illustration, not a screenshot.</sub>
+
 My [Ghostty](https://ghostty.org) setup for macOS: Kanso Zen theme, animated glow background, cursor trail, tmux-like splits on Cmd.
 
 Tested on Ghostty 1.4.0.
@@ -18,6 +24,8 @@ If something looks different, check `~/Library/Application Support/com.mitchellh
 
 ## Keys
 
+![Split shortcuts](assets/splits.svg)
+
 | Key | Action |
 |---|---|
 | `Cmd+D` / `Cmd+Shift+D` | Split right / down |
@@ -29,6 +37,10 @@ If something looks different, check `~/Library/Application Support/com.mitchellh
 | `Cmd+Shift+[` / `]` | Previous / next tab |
 | `Cmd+Shift+N` | New window, from any app (needs Accessibility permission) |
 | `Cmd+K` | Clear screen |
+
+## Colors
+
+![Kanso Zen palette](assets/palette.svg)
 
 ## Worth knowing
 
