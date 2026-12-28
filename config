@@ -1,0 +1,101 @@
+# Theme & colors
+theme = Kanso Zen
+foreground = #dce2e6
+palette = 8=#5c6773
+bold-is-bright = true
+minimum-contrast = 1.1
+# empty = drop the theme's own cursor and selection colors
+cursor-color =
+selection-background =
+selection-foreground =
+
+# Font
+font-family = JetBrainsMono Nerd Font
+font-family-bold = JetBrainsMono Nerd Font Bold
+font-family-italic = JetBrainsMono Nerd Font Italic
+font-family-bold-italic = JetBrainsMono Nerd Font Bold Italic
+font-size = 14
+font-thicken = true
+adjust-cell-height = 10%
+
+# Cursor
+cursor-style = bar
+cursor-style-blink = false
+
+# Shaders (paths are relative to this file)
+custom-shader = shaders/crazy_bg.glsl
+custom-shader = shaders/cursor_blaze.glsl
+custom-shader-animation = true
+
+# Window
+background-opacity = 0.92
+background-blur = 35
+window-padding-x = 10
+window-padding-y = 8
+window-theme = ghostty
+window-colorspace = display-p3
+window-save-state = always
+unfocused-split-opacity = 0.72
+macos-titlebar-style = tabs
+macos-titlebar-proxy-icon = hidden
+resize-overlay = always
+resize-overlay-duration = 300ms
+
+# Shell integration
+shell-integration = zsh
+shell-integration-features = cursor,sudo,title
+
+# Mouse & links
+mouse-hide-while-typing = true
+link-url = true
+mouse-scroll-multiplier = 3
+
+# Clipboard
+copy-on-select = clipboard
+clipboard-paste-protection = false
+clipboard-trim-trailing-spaces = true
+
+# Keybindings
+# Splits (tmux-like with Cmd)
+keybind = cmd+d=new_split:right
+keybind = cmd+shift+d=new_split:down
+keybind = cmd+shift+enter=toggle_split_zoom
+keybind = cmd+alt+left=goto_split:left
+keybind = cmd+alt+right=goto_split:right
+keybind = cmd+alt+up=goto_split:top
+keybind = cmd+alt+down=goto_split:bottom
+keybind = cmd+shift+left=resize_split:left,40
+keybind = cmd+shift+right=resize_split:right,40
+keybind = cmd+shift+up=resize_split:up,40
+keybind = cmd+shift+down=resize_split:down,40
+keybind = cmd+shift+w=close_surface
+
+# Tabs
+keybind = cmd+t=new_tab
+keybind = global:cmd+shift+n=new_window
+keybind = cmd+w=close_tab
+keybind = cmd+shift+[=previous_tab
+keybind = cmd+shift+]=next_tab
+
+# Quick actions
+keybind = cmd+shift+c=copy_to_clipboard
+keybind = cmd+shift+v=paste_from_clipboard
+keybind = cmd+k=clear_screen
+keybind = cmd+equal=increase_font_size:1
+keybind = cmd+minus=decrease_font_size:1
+keybind = cmd+0=reset_font_size
+keybind = cmd+shift+f=toggle_fullscreen
+keybind = cmd+ctrl+f=inspector:toggle
+
+# Misc
+confirm-close-surface = false
+quit-after-last-window-closed = true
+# bytes, not lines (100 MB per tab, allocated lazily)
+scrollback-limit = 100000000
+auto-update = check
+
+# Notifications
+desktop-notifications = true
+
+# Both Option keys act as Alt (needed for nvim Alt keymaps)
+macos-option-as-alt = true
